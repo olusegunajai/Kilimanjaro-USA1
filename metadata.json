@@ -1,0 +1,5 @@
+{
+  "name": "Kilimanjaro USA",
+  "description": "Premium West African Food & Lounge experience in the USA. Luxury dining, vibrant nightlife, and authentic cuisine.",
+  "requestFramePermissions": ["geolocation"]
+}
